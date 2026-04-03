@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Mother Dairy Shakti Nagar, Jabalpur</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Mother<span>Dairy</span></div>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <span class="hero__tag">We're Here For You</span>
+    <h1>Contact &amp; <em style="color:#90CAF9">Visit Us</em></h1>
+    <p style="color:rgba(255,255,255,.75);margin-top:.8rem;font-size:1.05rem">Shakti Nagar, Jabalpur — open every morning from 6 AM</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact__grid">
+
+        <!-- INFO -->
+        <div class="contact-info">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Visit Our <em>Outlet</em></h2>
+          <p>We're located in the heart of Shakti Nagar, Jabalpur. Feel free to walk in, call us, or fill the form to enquire about home delivery or bulk orders.</p>
+
+          <div class="info-block">
+            <div class="info-block__icon">📍</div>
+            <div class="info-block__text">
+              <h4>Address</h4>
+              <p>Mother Dairy Outlet, Near Shakti Nagar Main Market,<br />Shakti Nagar, Jabalpur — 482001, Madhya Pradesh</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon">📞</div>
+            <div class="info-block__text">
+              <h4>Phone</h4>
+              <p>+91 94251 XXXXX<br />Available 6 AM – 9 PM</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon">✉️</div>
+            <div class="info-block__text">
+              <h4>Email</h4>
+              <p>motherdairy.shakti@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon">🕐</div>
+            <div class="info-block__text">
+              <h4>Store Hours</h4>
+              <p>Monday – Saturday: 6:00 AM – 9:00 PM<br />Sunday: 6:00 AM – 12:00 PM (noon)</p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon">🛵</div>
+            <div class="info-block__text">
+              <h4>Home Delivery</h4>
+              <p>Available in Shakti Nagar &amp; nearby areas.<br />Call to set up your daily subscription.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div>
+          <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Rahul Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="rahul@email.com" />
+              </div>
+              <div class="form-group">
+                <label for="subject">I'm interested in...</label>
+                <select id="subject" name="subject">
+                  <option value="">-- Select --</option>
+                  <option value="delivery">Daily Home Delivery Subscription</option>
+                  <option value="bulk">Bulk / Wholesale Order</option>
+                  <option value="product">Product Enquiry</option>
+                  <option value="feedback">Feedback / Complaint</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message *</label>
+                <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">Send Message →</button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              ✅ Thank you! We've received your message and will get back to you shortly.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <div class="container">
+      <div class="section-label">Find Us</div>
+      <h2 class="section-title" style="margin-bottom:1.5rem">Our <em>Location</em></h2>
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29315.49076741254!2d79.93193!3d23.18217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3981b1a6c9a1a4b3%3A0x7a8a8e89a97b56e!2sShakti%20Nagar%2C%20Jabalpur%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Shakti Nagar, Jabalpur Map">
+        </iframe>
+      </div>
+      <p style="color:var(--ink-lt);font-size:.88rem;margin-top:.8rem;text-align:center">
+        📍 Near Shakti Nagar Main Market, Jabalpur — 482001
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Start Your Daily Delivery Today</h2>
+      <p>Call us or WhatsApp to set up your daily milk subscription. Fresh dairy at your door every morning.</p>
+      <a href="tel:+9194251XXXXX" class="btn btn--white">📞 Call Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__logo">Mother<span>Dairy</span></div>
+        <p>Authorised Franchise Outlet<br />Shakti Nagar, Jabalpur, MP<br />Pure. Fresh. Trusted.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Store Hours</h4>
+        <p>Mon – Sat: 6 AM – 9 PM<br />Sunday: 6 AM – 12 PM</p>
+        <h4 style="margin-top:1rem">Contact</h4>
+        <p>+91 94251 XXXXX<br />Shakti Nagar, Jabalpur — 482001</p>
+      </div>
+    </div>
+    <div class="footer__copy">© 2025 Mother Dairy — Shakti Nagar, Jabalpur. Authorised Franchise Outlet. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
